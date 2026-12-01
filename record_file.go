@@ -2,6 +2,8 @@ package dalgo2fsingitdb
 
 import (
 	"encoding/json"
+	"encoding/json/jsontext"
+	jsonv2 "encoding/json/v2"
 	"errors"
 	"fmt"
 	"os"
@@ -184,7 +186,7 @@ func writeRecordToFile(path string, format ingitdb.RecordFormat, data map[string
 			return fmt.Errorf("failed to marshal data as YAML: %w", err)
 		}
 	case ingitdb.RecordFormatJSON:
-		content, err = json.MarshalIndent(data, "", "  ")
+		content, err = jsonv2.Marshal(data, json.DefaultOptionsV1(), jsontext.WithIndent("  "))
 		if err != nil {
 			return fmt.Errorf("failed to marshal data as JSON: %w", err)
 		}
