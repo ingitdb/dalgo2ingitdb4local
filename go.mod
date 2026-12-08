@@ -2,7 +2,7 @@ module github.com/ingitdb/dalgo2ingitdb4local
 
 go 1.27.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/dal-go/dalgo v0.104.0
