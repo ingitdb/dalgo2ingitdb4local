@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/dal-go/dalgo v0.105.6
-	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
+	github.com/dal-go/record v0.1.6-0.20261210040430-527cde3a64d9
 	github.com/ingitdb/dalgo2ingitdb v0.9.9
 	github.com/ingitdb/ingitdb-go/ingitdb v0.11.5
 	github.com/pelletier/go-toml/v2 v2.4.3
